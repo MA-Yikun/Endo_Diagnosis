@@ -1,0 +1,355 @@
+{
+  "seed": 20260718,
+  "datasets": {
+    "anatomy_dataset": {
+      "type": "classwise_6_2_2",
+      "counts": {
+        "ileocecal_valve": {
+          "total": 4189,
+          "train": 2513,
+          "val": 837,
+          "test": 839
+        },
+        "pylorus": {
+          "total": 1529,
+          "train": 917,
+          "val": 305,
+          "test": 307
+        }
+      }
+    },
+    "disease_dataset": {
+      "type": "classwise_6_2_2",
+      "counts": {
+        "angiectasia": {
+          "total": 866,
+          "train": 519,
+          "val": 173,
+          "test": 174
+        },
+        "blood_fresh": {
+          "total": 446,
+          "train": 267,
+          "val": 89,
+          "test": 90
+        },
+        "erosion": {
+          "total": 506,
+          "train": 303,
+          "val": 101,
+          "test": 102
+        },
+        "erythema": {
+          "total": 159,
+          "train": 95,
+          "val": 31,
+          "test": 33
+        },
+        "lymphangiectasia": {
+          "total": 592,
+          "train": 355,
+          "val": 118,
+          "test": 119
+        },
+        "normal_clean_mucosa": {
+          "total": 5000,
+          "train": 3000,
+          "val": 1000,
+          "test": 1000
+        },
+        "polyp": {
+          "total": 55,
+          "train": 33,
+          "val": 11,
+          "test": 11
+        },
+        "reduced_mucosal_view": {
+          "total": 2906,
+          "train": 1743,
+          "val": 581,
+          "test": 582
+        },
+        "ulcer": {
+          "total": 854,
+          "train": 512,
+          "val": 170,
+          "test": 172
+        }
+      }
+    },
+    "galar_anatomy": {
+      "type": "copied_existing_split",
+      "counts": {
+        "train": {
+          "mouth": 223,
+          "esophagus": 248,
+          "stomach": 6000,
+          "small intestine": 6000,
+          "colon": 6000
+        },
+        "val": {
+          "mouth": 310,
+          "esophagus": 135,
+          "stomach": 2000,
+          "small intestine": 2000,
+          "colon": 2000
+        },
+        "test": {
+          "mouth": 268,
+          "esophagus": 189,
+          "stomach": 2000,
+          "small intestine": 2000,
+          "colon": 2000
+        }
+      }
+    },
+    "galar_anatomy_image": {
+      "type": "copied_existing_split",
+      "counts": {
+        "train": {
+          "z-line": 0,
+          "pylorus": 0,
+          "ileocecal valve": 0,
+          "mouth": 481,
+          "esophagus": 344,
+          "stomach": 6000,
+          "small intestine": 6000,
+          "colon": 6000
+        },
+        "val": {
+          "z-line": 0,
+          "pylorus": 0,
+          "ileocecal valve": 0,
+          "mouth": 160,
+          "esophagus": 115,
+          "stomach": 2000,
+          "small intestine": 2000,
+          "colon": 2000
+        },
+        "test": {
+          "z-line": 0,
+          "pylorus": 0,
+          "ileocecal valve": 0,
+          "mouth": 160,
+          "esophagus": 114,
+          "stomach": 2000,
+          "small intestine": 2000,
+          "colon": 2000
+        }
+      },
+      "notes": "Downsampled stomach, small intestine, and colon to 6000/2000/2000 for train/val/test."
+    },
+    "galar_disease": {
+      "type": "copied_existing_split",
+      "counts": {
+        "train": {
+          "ulcer": 26,
+          "polyp": 475,
+          "active bleeding": 312,
+          "blood": 10039,
+          "erythema": 1398,
+          "erosion": 692,
+          "angiectasia": 6714,
+          "foreign body": 35,
+          "hematin": 7698,
+          "cancer": 7006,
+          "lymphangioectasis": 1389
+        },
+        "val": {
+          "ulcer": 8,
+          "polyp": 158,
+          "active bleeding": 104,
+          "blood": 3346,
+          "erythema": 466,
+          "erosion": 230,
+          "angiectasia": 2238,
+          "foreign body": 11,
+          "hematin": 2566,
+          "cancer": 2335,
+          "lymphangioectasis": 463
+        },
+        "test": {
+          "ulcer": 10,
+          "polyp": 159,
+          "active bleeding": 104,
+          "blood": 3347,
+          "erythema": 467,
+          "erosion": 232,
+          "angiectasia": 2239,
+          "foreign body": 13,
+          "hematin": 2566,
+          "cancer": 2337,
+          "lymphangioectasis": 464
+        }
+      }
+    },
+    "anomalies_combined": {
+      "type": "classwise_6_2_2",
+      "counts": {
+        "Angiodysplasia": {
+          "total": 1861,
+          "train": 1116,
+          "val": 372,
+          "test": 373
+        },
+        "Angioectasias": {
+          "total": 1776,
+          "train": 1065,
+          "val": 355,
+          "test": 356
+        },
+        "Bleeding": {
+          "total": 4354,
+          "train": 2612,
+          "val": 870,
+          "test": 872
+        },
+        "Diverticulum": {
+          "total": 108,
+          "train": 64,
+          "val": 21,
+          "test": 23
+        },
+        "Erosion": {
+          "total": 12970,
+          "train": 7782,
+          "val": 2594,
+          "test": 2594
+        },
+        "Erythema": {
+          "total": 2272,
+          "train": 1363,
+          "val": 454,
+          "test": 455
+        },
+        "Foreign Body": {
+          "total": 4676,
+          "train": 2805,
+          "val": 935,
+          "test": 936
+        },
+        "Lymph Follicle": {
+          "total": 13574,
+          "train": 8144,
+          "val": 2714,
+          "test": 2716
+        },
+        "Lymphangiectasia": {
+          "total": 2376,
+          "train": 1425,
+          "val": 475,
+          "test": 476
+        },
+        "Normal": {
+          "total": 16666,
+          "train": 10000,
+          "val": 3333,
+          "test": 3333
+        },
+        "Polypoid": {
+          "total": 6698,
+          "train": 4018,
+          "val": 1339,
+          "test": 1341
+        },
+        "Reduced Mucosal View": {
+          "total": 5812,
+          "train": 3487,
+          "val": 1162,
+          "test": 1163
+        },
+        "Stenosis": {
+          "total": 888,
+          "train": 532,
+          "val": 177,
+          "test": 179
+        },
+        "Submucosal tumor (SMT)": {
+          "total": 1084,
+          "train": 650,
+          "val": 216,
+          "test": 218
+        },
+        "Ulcer": {
+          "total": 1672,
+          "train": 1003,
+          "val": 334,
+          "test": 335
+        },
+        "Vascular Lesions": {
+          "total": 604,
+          "train": 362,
+          "val": 120,
+          "test": 122
+        },
+        "Venous": {
+          "total": 1828,
+          "train": 1096,
+          "val": 365,
+          "test": 367
+        }
+      },
+      "notes": "Normal downsampled to 10000/3333/3333 for train/val/test."
+    },
+    "kvasir_capsule_disease": {
+      "type": "classwise_6_2_2",
+      "source_json": "/VisCom-HDD-1/HuaWei_Endo_Project/kvasir-capsule-labeled-images/disease_dataset.json",
+      "counts": {
+        "angiectasia": {
+          "total": 866,
+          "train": 519,
+          "val": 173,
+          "test": 174
+        },
+        "blood_fresh": {
+          "total": 446,
+          "train": 267,
+          "val": 89,
+          "test": 90
+        },
+        "erosion": {
+          "total": 506,
+          "train": 303,
+          "val": 101,
+          "test": 102
+        },
+        "erythema": {
+          "total": 159,
+          "train": 95,
+          "val": 31,
+          "test": 33
+        },
+        "lymphangiectasia": {
+          "total": 592,
+          "train": 355,
+          "val": 118,
+          "test": 119
+        },
+        "normal_clean_mucosa": {
+          "total": 5000,
+          "train": 3000,
+          "val": 1000,
+          "test": 1000
+        },
+        "polyp": {
+          "total": 55,
+          "train": 33,
+          "val": 11,
+          "test": 11
+        },
+        "reduced_mucosal_view": {
+          "total": 2906,
+          "train": 1743,
+          "val": 581,
+          "test": 582
+        },
+        "ulcer": {
+          "total": 854,
+          "train": 512,
+          "val": 170,
+          "test": 172
+        }
+      }
+    }
+  }
+}

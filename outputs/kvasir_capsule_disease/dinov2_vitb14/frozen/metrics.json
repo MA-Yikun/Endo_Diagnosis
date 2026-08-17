@@ -1,0 +1,19 @@
+{
+  "best_val_macro_f1": 0.7897811232948543,
+  "test_metrics": {
+    "loss": 0.46926807025728967,
+    "accuracy": 0.8497590889180903,
+    "macro_f1": 0.7864303205811495
+  },
+  "class_to_idx": {
+    "angiectasia": 0,
+    "blood_fresh": 1,
+    "erosion": 2,
+    "erythema": 3,
+    "lymphangiectasia": 4,
+    "normal_clean_mucosa": 5,
+    "polyp": 6,
+    "reduced_mucosal_view": 7,
+    "ulcer": 8
+  }
+}

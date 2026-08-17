@@ -1,0 +1,92 @@
+{
+  "checkpoint_path": "outputs/galar_anatomy/gastronet_vits/frozen/best.pth",
+  "task_name": "galar_anatomy",
+  "model_name": "gastronet_vits",
+  "freeze_backbone": true,
+  "mode": "frozen",
+  "loss": 0.34553412005676837,
+  "accuracy": 0.8731609106396159,
+  "macro_f1": 0.8328594289591373,
+  "confusion_matrix": [
+    [
+      1597,
+      29,
+      6,
+      320,
+      48
+    ],
+    [
+      0,
+      169,
+      11,
+      3,
+      6
+    ],
+    [
+      2,
+      19,
+      215,
+      4,
+      28
+    ],
+    [
+      177,
+      40,
+      15,
+      1729,
+      39
+    ],
+    [
+      18,
+      17,
+      30,
+      7,
+      1928
+    ]
+  ],
+  "classification_report": {
+    "colon": {
+      "precision": 0.8901895206243032,
+      "recall": 0.7985,
+      "f1-score": 0.841855561412757,
+      "support": 2000.0
+    },
+    "esophagus": {
+      "precision": 0.6167883211678832,
+      "recall": 0.8941798941798942,
+      "f1-score": 0.7300215982721382,
+      "support": 189.0
+    },
+    "mouth": {
+      "precision": 0.776173285198556,
+      "recall": 0.8022388059701493,
+      "f1-score": 0.7889908256880735,
+      "support": 268.0
+    },
+    "small intestine": {
+      "precision": 0.8380998545807077,
+      "recall": 0.8645,
+      "f1-score": 0.8510952498154073,
+      "support": 2000.0
+    },
+    "stomach": {
+      "precision": 0.9409468033186921,
+      "recall": 0.964,
+      "f1-score": 0.9523339096073105,
+      "support": 2000.0
+    },
+    "accuracy": 0.8731609106396159,
+    "macro avg": {
+      "precision": 0.8124395569780285,
+      "recall": 0.8646837400300086,
+      "f1-score": 0.8328594289591373,
+      "support": 6457.0
+    },
+    "weighted avg": {
+      "precision": 0.8770419374603297,
+      "recall": 0.8731609106396159,
+      "f1-score": 0.8734695779818473,
+      "support": 6457.0
+    }
+  }
+}

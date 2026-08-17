@@ -1,0 +1,6 @@
+class_id,class_name,correct,total,accuracy
+0,colon,851,2000,0.4255
+1,esophagus,134,189,0.708994708994709
+2,mouth,168,268,0.6268656716417911
+3,small intestine,1605,2000,0.8025
+4,stomach,1792,2000,0.896

@@ -1,0 +1,236 @@
+{
+  "checkpoint_path": "outputs/galar_disease/moe_resnet50_gastronet/group_resnet_unfrozen_gastronet_frozen_g8_separate_heads_20_10/best.pth",
+  "task_name": "galar_disease",
+  "model_name": "moe_resnet50_gastronet",
+  "freeze_backbone": false,
+  "mode": "group_resnet_unfrozen_gastronet_frozen_g8_separate_heads_20_10",
+  "loss": 0.3017122996454563,
+  "accuracy": 0.9013235047746692,
+  "macro_f1": 0.7878042853576249,
+  "confusion_matrix": [
+    [
+      82,
+      0,
+      1,
+      6,
+      0,
+      0,
+      0,
+      0,
+      0,
+      15,
+      0
+    ],
+    [
+      4,
+      1995,
+      17,
+      10,
+      14,
+      134,
+      0,
+      16,
+      28,
+      20,
+      1
+    ],
+    [
+      131,
+      11,
+      2992,
+      111,
+      8,
+      10,
+      11,
+      44,
+      8,
+      21,
+      0
+    ],
+    [
+      60,
+      6,
+      13,
+      2212,
+      4,
+      2,
+      0,
+      13,
+      17,
+      8,
+      2
+    ],
+    [
+      0,
+      2,
+      1,
+      1,
+      214,
+      4,
+      0,
+      6,
+      0,
+      3,
+      1
+    ],
+    [
+      0,
+      7,
+      0,
+      1,
+      7,
+      416,
+      0,
+      7,
+      23,
+      4,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      13,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      8,
+      26,
+      42,
+      28,
+      9,
+      167,
+      0,
+      2248,
+      22,
+      15,
+      1
+    ],
+    [
+      0,
+      2,
+      4,
+      1,
+      0,
+      6,
+      0,
+      0,
+      442,
+      9,
+      0
+    ],
+    [
+      7,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      3,
+      9,
+      137,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      9
+    ]
+  ],
+  "classification_report": {
+    "active bleeding": {
+      "precision": 0.27986348122866894,
+      "recall": 0.7884615384615384,
+      "f1-score": 0.41309823677581864,
+      "support": 104.0
+    },
+    "angiectasia": {
+      "precision": 0.9736456808199122,
+      "recall": 0.8910227780259045,
+      "f1-score": 0.9305037313432836,
+      "support": 2239.0
+    },
+    "blood": {
+      "precision": 0.9742754802995767,
+      "recall": 0.893934867045115,
+      "f1-score": 0.9323776877531942,
+      "support": 3347.0
+    },
+    "cancer": {
+      "precision": 0.9333333333333333,
+      "recall": 0.9465126230209671,
+      "f1-score": 0.9398767792649246,
+      "support": 2337.0
+    },
+    "erosion": {
+      "precision": 0.8326848249027238,
+      "recall": 0.9224137931034483,
+      "f1-score": 0.8752556237218814,
+      "support": 232.0
+    },
+    "erythema": {
+      "precision": 0.5621621621621622,
+      "recall": 0.8907922912205567,
+      "f1-score": 0.6893123446561723,
+      "support": 467.0
+    },
+    "foreign body": {
+      "precision": 0.5416666666666666,
+      "recall": 1.0,
+      "f1-score": 0.7027027027027027,
+      "support": 13.0
+    },
+    "hematin": {
+      "precision": 0.9619169875909286,
+      "recall": 0.8760717069368668,
+      "f1-score": 0.9169895982051806,
+      "support": 2566.0
+    },
+    "lymphangioectasis": {
+      "precision": 0.8051001821493625,
+      "recall": 0.9525862068965517,
+      "f1-score": 0.8726554787759131,
+      "support": 464.0
+    },
+    "polyp": {
+      "precision": 0.5905172413793104,
+      "recall": 0.8616352201257862,
+      "f1-score": 0.7007672634271099,
+      "support": 159.0
+    },
+    "ulcer": {
+      "precision": 0.5625,
+      "recall": 0.9,
+      "f1-score": 0.6923076923076923,
+      "support": 10.0
+    },
+    "accuracy": 0.9013235047746692,
+    "macro avg": {
+      "precision": 0.7288787309575132,
+      "recall": 0.9021300931669759,
+      "f1-score": 0.7878042853576249,
+      "support": 11938.0
+    },
+    "weighted avg": {
+      "precision": 0.9260609403413482,
+      "recall": 0.9013235047746692,
+      "f1-score": 0.9091871379545916,
+      "support": 11938.0
+    }
+  }
+}

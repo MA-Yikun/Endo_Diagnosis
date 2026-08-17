@@ -1,0 +1,21 @@
+{
+  "best_val_macro_f1": 0.6116812220570284,
+  "test_metrics": {
+    "loss": 0.7149742069626238,
+    "accuracy": 0.806584017423354,
+    "macro_f1": 0.6135237937081975
+  },
+  "class_to_idx": {
+    "active bleeding": 0,
+    "angiectasia": 1,
+    "blood": 2,
+    "cancer": 3,
+    "erosion": 4,
+    "erythema": 5,
+    "foreign body": 6,
+    "hematin": 7,
+    "lymphangioectasis": 8,
+    "polyp": 9,
+    "ulcer": 10
+  }
+}

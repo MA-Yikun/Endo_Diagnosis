@@ -1,0 +1,15 @@
+{
+  "best_val_macro_f1": 0.6891532120689294,
+  "test_metrics": {
+    "loss": 1.4741780991310192,
+    "accuracy": 0.6645501006659439,
+    "macro_f1": 0.6043385818756214
+  },
+  "class_to_idx": {
+    "colon": 0,
+    "esophagus": 1,
+    "mouth": 2,
+    "small intestine": 3,
+    "stomach": 4
+  }
+}

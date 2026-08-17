@@ -1,0 +1,19 @@
+{
+  "best_val_macro_f1": 0.8997376240418072,
+  "test_metrics": {
+    "loss": 0.33101825222583015,
+    "accuracy": 0.8637137989778535,
+    "macro_f1": 0.8539015243704846,
+    "resnet_accuracy": 0.740901347374942,
+    "resnet_macro_f1": 0.6840087478011196,
+    "gastronet_accuracy": 0.8869444014248102,
+    "gastronet_macro_f1": 0.8688753870111883
+  },
+  "class_to_idx": {
+    "colon": 0,
+    "esophagus": 1,
+    "mouth": 2,
+    "small intestine": 3,
+    "stomach": 4
+  }
+}

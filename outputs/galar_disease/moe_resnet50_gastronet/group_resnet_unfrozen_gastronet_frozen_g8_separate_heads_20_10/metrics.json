@@ -1,0 +1,25 @@
+{
+  "best_val_macro_f1": 0.7902582878369895,
+  "test_metrics": {
+    "loss": 0.3017122996454563,
+    "accuracy": 0.9013235047746692,
+    "macro_f1": 0.7878042853576249,
+    "resnet_accuracy": 0.9171553023957112,
+    "resnet_macro_f1": 0.8196369196623188,
+    "gastronet_accuracy": 0.8984754565253812,
+    "gastronet_macro_f1": 0.7824314459999563
+  },
+  "class_to_idx": {
+    "active bleeding": 0,
+    "angiectasia": 1,
+    "blood": 2,
+    "cancer": 3,
+    "erosion": 4,
+    "erythema": 5,
+    "foreign body": 6,
+    "hematin": 7,
+    "lymphangioectasis": 8,
+    "polyp": 9,
+    "ulcer": 10
+  }
+}

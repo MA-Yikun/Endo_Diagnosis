@@ -1,0 +1,10 @@
+class_id,class_name,correct,total,accuracy
+0,angiectasia,170,174,0.9770114942528736
+1,blood_fresh,90,90,1.0
+2,erosion,100,102,0.9803921568627451
+3,erythema,30,33,0.9090909090909091
+4,lymphangiectasia,116,119,0.9747899159663865
+5,normal_clean_mucosa,989,1000,0.989
+6,polyp,11,11,1.0
+7,reduced_mucosal_view,579,582,0.9948453608247423
+8,ulcer,170,172,0.9883720930232558

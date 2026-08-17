@@ -1,0 +1,23 @@
+{
+  "best_val_macro_f1": 0.9331734712945696,
+  "test_metrics": {
+    "loss": 0.19308635395997667,
+    "accuracy": 0.9575120455540955,
+    "macro_f1": 0.9436228909164677,
+    "resnet_accuracy": 0.9448094612352168,
+    "resnet_macro_f1": 0.9228484889629917,
+    "gastronet_accuracy": 0.9566360052562418,
+    "gastronet_macro_f1": 0.9392001194766123
+  },
+  "class_to_idx": {
+    "angiectasia": 0,
+    "blood_fresh": 1,
+    "erosion": 2,
+    "erythema": 3,
+    "lymphangiectasia": 4,
+    "normal_clean_mucosa": 5,
+    "polyp": 6,
+    "reduced_mucosal_view": 7,
+    "ulcer": 8
+  }
+}

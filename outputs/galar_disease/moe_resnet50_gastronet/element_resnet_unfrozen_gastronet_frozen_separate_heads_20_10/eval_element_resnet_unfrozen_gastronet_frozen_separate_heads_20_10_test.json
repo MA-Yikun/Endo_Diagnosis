@@ -1,0 +1,236 @@
+{
+  "checkpoint_path": "outputs/galar_disease/moe_resnet50_gastronet/element_resnet_unfrozen_gastronet_frozen_separate_heads_20_10/best.pth",
+  "task_name": "galar_disease",
+  "model_name": "moe_resnet50_gastronet",
+  "freeze_backbone": false,
+  "mode": "element_resnet_unfrozen_gastronet_frozen_separate_heads_20_10",
+  "loss": 0.26040141063032884,
+  "accuracy": 0.9151449153962138,
+  "macro_f1": 0.8167917746004495,
+  "confusion_matrix": [
+    [
+      83,
+      0,
+      1,
+      7,
+      0,
+      0,
+      0,
+      0,
+      0,
+      13,
+      0
+    ],
+    [
+      0,
+      2055,
+      14,
+      10,
+      11,
+      106,
+      0,
+      17,
+      14,
+      11,
+      1
+    ],
+    [
+      118,
+      13,
+      3024,
+      109,
+      4,
+      4,
+      11,
+      41,
+      13,
+      10,
+      0
+    ],
+    [
+      51,
+      4,
+      18,
+      2237,
+      0,
+      0,
+      0,
+      10,
+      9,
+      8,
+      0
+    ],
+    [
+      0,
+      4,
+      0,
+      0,
+      214,
+      5,
+      0,
+      6,
+      0,
+      2,
+      1
+    ],
+    [
+      1,
+      9,
+      0,
+      1,
+      6,
+      430,
+      0,
+      6,
+      11,
+      2,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      13,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      20,
+      47,
+      28,
+      5,
+      163,
+      0,
+      2277,
+      13,
+      11,
+      0
+    ],
+    [
+      0,
+      1,
+      4,
+      1,
+      0,
+      8,
+      0,
+      0,
+      445,
+      5,
+      0
+    ],
+    [
+      7,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      3,
+      7,
+      139,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8
+    ]
+  ],
+  "classification_report": {
+    "active bleeding": {
+      "precision": 0.3155893536121673,
+      "recall": 0.7980769230769231,
+      "f1-score": 0.45231607629427795,
+      "support": 104.0
+    },
+    "angiectasia": {
+      "precision": 0.9757834757834758,
+      "recall": 0.9178204555605181,
+      "f1-score": 0.9459148446490219,
+      "support": 2239.0
+    },
+    "blood": {
+      "precision": 0.9726600192988099,
+      "recall": 0.903495667762175,
+      "f1-score": 0.9368029739776952,
+      "support": 3347.0
+    },
+    "cancer": {
+      "precision": 0.9348098620977852,
+      "recall": 0.9572100984167736,
+      "f1-score": 0.945877378435518,
+      "support": 2337.0
+    },
+    "erosion": {
+      "precision": 0.8879668049792531,
+      "recall": 0.9224137931034483,
+      "f1-score": 0.904862579281184,
+      "support": 232.0
+    },
+    "erythema": {
+      "precision": 0.5988857938718662,
+      "recall": 0.9207708779443254,
+      "f1-score": 0.7257383966244726,
+      "support": 467.0
+    },
+    "foreign body": {
+      "precision": 0.5416666666666666,
+      "recall": 1.0,
+      "f1-score": 0.7027027027027027,
+      "support": 13.0
+    },
+    "hematin": {
+      "precision": 0.9648305084745763,
+      "recall": 0.887373343725643,
+      "f1-score": 0.9244823386114495,
+      "support": 2566.0
+    },
+    "lymphangioectasis": {
+      "precision": 0.869140625,
+      "recall": 0.959051724137931,
+      "f1-score": 0.9118852459016393,
+      "support": 464.0
+    },
+    "polyp": {
+      "precision": 0.6915422885572139,
+      "recall": 0.8742138364779874,
+      "f1-score": 0.7722222222222223,
+      "support": 159.0
+    },
+    "ulcer": {
+      "precision": 0.7272727272727273,
+      "recall": 0.8,
+      "f1-score": 0.7619047619047619,
+      "support": 10.0
+    },
+    "accuracy": 0.9151449153962138,
+    "macro avg": {
+      "precision": 0.7709225568740492,
+      "recall": 0.9036751563823386,
+      "f1-score": 0.8167917746004495,
+      "support": 11938.0
+    },
+    "weighted avg": {
+      "precision": 0.9337190605151291,
+      "recall": 0.9151449153962138,
+      "f1-score": 0.9209801555612862,
+      "support": 11938.0
+    }
+  }
+}

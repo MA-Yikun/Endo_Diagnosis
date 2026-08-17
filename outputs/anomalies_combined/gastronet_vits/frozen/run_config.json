@@ -1,0 +1,51 @@
+{
+  "config": {
+    "task_name": "anomalies_combined",
+    "model_name": "gastronet_vits",
+    "checkpoint_path": "/VisCom-SSD-2/myk/DINOv3_training_202603/model_weight/GastroNet/VITS_GastroNet-5M_DINOv1.pth",
+    "pretrained": false,
+    "freeze_backbone": true,
+    "image_size": 224,
+    "batch_size": 256,
+    "epochs": 20,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "train_ratio": 0.6,
+    "val_ratio": 0.2,
+    "test_ratio": 0.2,
+    "seed": 42,
+    "num_workers": 8,
+    "use_amp": true,
+    "loss_name": "cross_entropy",
+    "use_class_weight": true,
+    "output_root": "/VisCom-HDD-1/HuaWei_Endo_Project/classification_project/outputs",
+    "train_json": "/VisCom-HDD-1/HuaWei_Endo_Project/classification_project/datasets/anomalies_combined_train.json",
+    "val_json": "/VisCom-HDD-1/HuaWei_Endo_Project/classification_project/datasets/anomalies_combined_val.json",
+    "test_json": "/VisCom-HDD-1/HuaWei_Endo_Project/classification_project/datasets/anomalies_combined_test.json"
+  },
+  "class_to_idx": {
+    "Angiodysplasia": 0,
+    "Angioectasias": 1,
+    "Bleeding": 2,
+    "Diverticulum": 3,
+    "Erosion": 4,
+    "Erythema": 5,
+    "Foreign Body": 6,
+    "Lymph Follicle": 7,
+    "Lymphangiectasia": 8,
+    "Normal": 9,
+    "Polypoid": 10,
+    "Reduced Mucosal View": 11,
+    "Stenosis": 12,
+    "Submucosal tumor (SMT)": 13,
+    "Ulcer": 14,
+    "Vascular Lesions": 15,
+    "Venous": 16
+  },
+  "split_sizes": {
+    "train": 47524,
+    "val": 15836,
+    "test": 15859
+  },
+  "mode": "frozen"
+}

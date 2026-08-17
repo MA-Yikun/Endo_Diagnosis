@@ -1,0 +1,31 @@
+{
+  "best_val_macro_f1": 0.7927322490729648,
+  "test_metrics": {
+    "loss": 0.47086310589048164,
+    "accuracy": 0.8377577400844947,
+    "macro_f1": 0.7980080655648489,
+    "resnet_accuracy": 0.84494608739517,
+    "resnet_macro_f1": 0.7973548157413493,
+    "gastronet_accuracy": 0.7997982218298758,
+    "gastronet_macro_f1": 0.7454492550448465
+  },
+  "class_to_idx": {
+    "Angiodysplasia": 0,
+    "Angioectasias": 1,
+    "Bleeding": 2,
+    "Diverticulum": 3,
+    "Erosion": 4,
+    "Erythema": 5,
+    "Foreign Body": 6,
+    "Lymph Follicle": 7,
+    "Lymphangiectasia": 8,
+    "Normal": 9,
+    "Polypoid": 10,
+    "Reduced Mucosal View": 11,
+    "Stenosis": 12,
+    "Submucosal tumor (SMT)": 13,
+    "Ulcer": 14,
+    "Vascular Lesions": 15,
+    "Venous": 16
+  }
+}

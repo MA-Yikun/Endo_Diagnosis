@@ -1,0 +1,180 @@
+{
+  "checkpoint_path": "outputs/kvasir_capsule_disease/moe_resnet50_gastronet/element_resnet_unfrozen_gastronet_frozen_separate_heads_20_10/best.pth",
+  "task_name": "kvasir_capsule_disease",
+  "model_name": "moe_resnet50_gastronet",
+  "freeze_backbone": false,
+  "mode": "element_resnet_unfrozen_gastronet_frozen_separate_heads_20_10",
+  "loss": 0.1511308977668399,
+  "accuracy": 0.967586508979413,
+  "macro_f1": 0.9522494834341292,
+  "confusion_matrix": [
+    [
+      164,
+      0,
+      2,
+      0,
+      0,
+      8,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      90,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      97,
+      1,
+      1,
+      0,
+      0,
+      0,
+      3
+    ],
+    [
+      0,
+      0,
+      0,
+      31,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      117,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      4,
+      0,
+      15,
+      8,
+      6,
+      952,
+      0,
+      13,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      11,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      578,
+      1
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      169
+    ]
+  ],
+  "classification_report": {
+    "angiectasia": {
+      "precision": 0.9761904761904762,
+      "recall": 0.9425287356321839,
+      "f1-score": 0.9590643274853801,
+      "support": 174.0
+    },
+    "blood_fresh": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 90.0
+    },
+    "erosion": {
+      "precision": 0.8434782608695652,
+      "recall": 0.9509803921568627,
+      "f1-score": 0.8940092165898618,
+      "support": 102.0
+    },
+    "erythema": {
+      "precision": 0.7380952380952381,
+      "recall": 0.9393939393939394,
+      "f1-score": 0.8266666666666667,
+      "support": 33.0
+    },
+    "lymphangiectasia": {
+      "precision": 0.9435483870967742,
+      "recall": 0.9831932773109243,
+      "f1-score": 0.9629629629629629,
+      "support": 119.0
+    },
+    "normal_clean_mucosa": {
+      "precision": 0.984488107549121,
+      "recall": 0.952,
+      "f1-score": 0.9679715302491103,
+      "support": 1000.0
+    },
+    "polyp": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 11.0
+    },
+    "reduced_mucosal_view": {
+      "precision": 0.9780033840947546,
+      "recall": 0.993127147766323,
+      "f1-score": 0.9855072463768116,
+      "support": 582.0
+    },
+    "ulcer": {
+      "precision": 0.9657142857142857,
+      "recall": 0.9825581395348837,
+      "f1-score": 0.9740634005763689,
+      "support": 172.0
+    },
+    "accuracy": 0.967586508979413,
+    "macro avg": {
+      "precision": 0.9366131266233572,
+      "recall": 0.9715312924216798,
+      "f1-score": 0.9522494834341292,
+      "support": 2283.0
+    },
+    "weighted avg": {
+      "precision": 0.9694788701807371,
+      "recall": 0.967586508979413,
+      "f1-score": 0.9680308270726081,
+      "support": 2283.0
+    }
+  }
+}

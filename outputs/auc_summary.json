@@ -1,0 +1,164 @@
+[
+  {
+    "task": "galar_anatomy",
+    "model": "resnet50",
+    "mode": "frozen",
+    "num_classes": 5,
+    "num_test_samples": 6457,
+    "auc_macro_ovr": 0.9339708485036494,
+    "auc_weighted_ovr": 0.9146825139480087
+  },
+  {
+    "task": "galar_anatomy",
+    "model": "resnet50",
+    "mode": "unfrozen",
+    "num_classes": 5,
+    "num_test_samples": 6457,
+    "auc_macro_ovr": 0.9187304665831519,
+    "auc_weighted_ovr": 0.8867494518985034
+  },
+  {
+    "task": "galar_anatomy",
+    "model": "dinov2_vitb14",
+    "mode": "frozen",
+    "num_classes": 5,
+    "num_test_samples": 6457,
+    "auc_macro_ovr": 0.9641054183035651,
+    "auc_weighted_ovr": 0.9519394215149019
+  },
+  {
+    "task": "galar_anatomy",
+    "model": "dinov2_vitb14",
+    "mode": "unfrozen",
+    "num_classes": 5,
+    "num_test_samples": 6457,
+    "auc_macro_ovr": 0.8935523482497869,
+    "auc_weighted_ovr": 0.8557315965871441
+  },
+  {
+    "task": "galar_anatomy",
+    "model": "gastronet_vits",
+    "mode": "frozen",
+    "num_classes": 5,
+    "num_test_samples": 6457,
+    "auc_macro_ovr": 0.9799680690369639,
+    "auc_weighted_ovr": 0.9762876240819702
+  },
+  {
+    "task": "galar_anatomy",
+    "model": "gastronet_vits",
+    "mode": "unfrozen",
+    "num_classes": 5,
+    "num_test_samples": 6457,
+    "auc_macro_ovr": 0.8708957498189932,
+    "auc_weighted_ovr": 0.8192987362120677
+  },
+  {
+    "task": "galar_disease",
+    "model": "resnet50",
+    "mode": "frozen",
+    "num_classes": 11,
+    "num_test_samples": 11938,
+    "auc_macro_ovr": 0.9721458637925092,
+    "auc_weighted_ovr": 0.966645378801094
+  },
+  {
+    "task": "galar_disease",
+    "model": "resnet50",
+    "mode": "unfrozen",
+    "num_classes": 11,
+    "num_test_samples": 11938,
+    "auc_macro_ovr": 0.9969054071123108,
+    "auc_weighted_ovr": 0.9969487334391214
+  },
+  {
+    "task": "galar_disease",
+    "model": "dinov2_vitb14",
+    "mode": "frozen",
+    "num_classes": 11,
+    "num_test_samples": 11938,
+    "auc_macro_ovr": 0.9834323481087238,
+    "auc_weighted_ovr": 0.9792484704435109
+  },
+  {
+    "task": "galar_disease",
+    "model": "dinov2_vitb14",
+    "mode": "unfrozen",
+    "num_classes": 11,
+    "num_test_samples": 11938,
+    "auc_macro_ovr": 0.9838451904245171,
+    "auc_weighted_ovr": 0.9831427870485776
+  },
+  {
+    "task": "galar_disease",
+    "model": "gastronet_vits",
+    "mode": "frozen",
+    "num_classes": 11,
+    "num_test_samples": 11938,
+    "auc_macro_ovr": 0.9838390777984318,
+    "auc_weighted_ovr": 0.9787632815662545
+  },
+  {
+    "task": "galar_disease",
+    "model": "gastronet_vits",
+    "mode": "unfrozen",
+    "num_classes": 11,
+    "num_test_samples": 11938,
+    "auc_macro_ovr": 0.9786631892866958,
+    "auc_weighted_ovr": 0.97571458979965
+  },
+  {
+    "task": "anomalies_combined",
+    "model": "resnet50",
+    "mode": "frozen",
+    "num_classes": 17,
+    "num_test_samples": 15859,
+    "auc_macro_ovr": 0.9430124166977365,
+    "auc_weighted_ovr": 0.9370286067426371
+  },
+  {
+    "task": "anomalies_combined",
+    "model": "resnet50",
+    "mode": "unfrozen",
+    "num_classes": 17,
+    "num_test_samples": 15859,
+    "auc_macro_ovr": 0.9882183592684287,
+    "auc_weighted_ovr": 0.9885460682042412
+  },
+  {
+    "task": "anomalies_combined",
+    "model": "dinov2_vitb14",
+    "mode": "frozen",
+    "num_classes": 17,
+    "num_test_samples": 15859,
+    "auc_macro_ovr": 0.9571928828436174,
+    "auc_weighted_ovr": 0.9466362038976639
+  },
+  {
+    "task": "anomalies_combined",
+    "model": "dinov2_vitb14",
+    "mode": "unfrozen",
+    "num_classes": 17,
+    "num_test_samples": 15859,
+    "auc_macro_ovr": 0.981054270132054,
+    "auc_weighted_ovr": 0.9784018278997321
+  },
+  {
+    "task": "anomalies_combined",
+    "model": "gastronet_vits",
+    "mode": "frozen",
+    "num_classes": 17,
+    "num_test_samples": 15859,
+    "auc_macro_ovr": 0.970649545417699,
+    "auc_weighted_ovr": 0.9636521487771817
+  },
+  {
+    "task": "anomalies_combined",
+    "model": "gastronet_vits",
+    "mode": "unfrozen",
+    "num_classes": 17,
+    "num_test_samples": 15859,
+    "auc_macro_ovr": 0.9721206503144728,
+    "auc_weighted_ovr": 0.9670437962747026
+  }
+]
